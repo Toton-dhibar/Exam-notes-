@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f2eb">
+<meta name="description" content="বিভূতিভূষণ বন্দ্যোপাধ্যায়ের পথের পাঁচালী উপন্যাসের তিন খণ্ডের সহজ পাঠ ও প্রশ্নোত্তর।">
+<title>পথের পাঁচালী — শিক্ষার্থী সহায়িকা</title>
+<style>
+:root{color-scheme:light;--bg:#f5f2eb;--paper:#fffdf8;--ink:#25251f;--muted:#66675c;--accent:#315f52;--line:#ded9cc}
+:root[data-theme=dark]{color-scheme:dark;--bg:#171b19;--paper:#222825;--ink:#eceee9;--muted:#b9c0b9;--accent:#9bc9ad;--line:#3a443e}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.8 'Noto Sans Bengali','Nirmala UI',sans-serif}
+header,main,footer{width:min(920px,100%);margin:auto;padding:20px}
+header{padding-top:48px}
+.eyebrow{color:var(--accent);font-weight:700}
+h1,h2,h3{line-height:1.35}
+h1{font-size:clamp(2rem,7vw,3rem);margin:.25em 0}
+.lead{color:var(--muted);max-width:65ch}
+.toolbar{display:flex;justify-content:flex-end;margin:12px 0}
+button{font:inherit;border:1px solid var(--line);border-radius:8px;background:var(--paper);color:var(--ink);padding:7px 12px;cursor:pointer}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px;margin:24px 0}
+.card{display:block;padding:20px;background:var(--paper);border:1px solid var(--line);border-radius:12px;color:inherit;text-decoration:none}
+.card:hover,.card:focus-visible{border-color:var(--accent);outline:2px solid var(--accent);outline-offset:2px}
+.card h2{color:var(--accent);font-size:1.35rem;margin:0 0 8px}
+.card p{margin:0;color:var(--muted)}
+.badge{display:inline-block;margin-top:12px;padding:2px 10px;border-radius:20px;background:var(--bg);color:var(--accent);font-size:.85em}
+footer{color:var(--muted);font-size:.9em;padding-bottom:40px}
+@media(max-width:520px){body{font-size:17px}header{padding-top:28px}.card{padding:16px}}
+@media print{body{background:white;color:#111;font-size:12pt}.toolbar{display:none}.card{break-inside:avoid;background:white;border-color:#aaa}}
+</style>
+</head>
+<body>
+<header>
+<div class="eyebrow">বিভূতিভূষণ বন্দ্যোপাধ্যায়</div>
+<h1>পথের পাঁচালী</h1>
+<p class="lead">তিন খণ্ডের সহজ পাঠ, চরিত্র ও বিষয়ের আলোচনা এবং পরীক্ষার প্রস্তুতির জন্য প্রশ্নোত্তর। পড়ার সুবিধার জন্য প্রতিটি পাতা আলাদা করে সাজানো হয়েছে।</p>
+<div class="toolbar"><button id="theme" type="button" aria-label="রং বদলান">ডার্ক / লাইট</button></div>
+</header>
+<main>
+<h2>পড়া শুরু করো</h2>
+<div class="grid">
+<a class="card" href="pather-panchali-bollali-balai.html">
+<h2>বল্লালী বালাই</h2>
+<p>রায় পরিবার, দুর্গা ও ইন্দির ঠাকরুনের জীবন, স্মৃতি এবং আশ্রয়ের টানাপোড়েন।</p>
+<span class="badge">প্রথম খণ্ড</span>
+</a>
+<a class="card" href="pather-panchali-am-antir-bhepu.html">
+<h2>আম-আঁটির ভেঁপু</h2>
+<p>অপু-দুর্গার শৈশব, গ্রামের জীবন, দারিদ্র্য, প্রকৃতি ও বিচ্ছেদের গল্প।</p>
+<span class="badge">দ্বিতীয় খণ্ড</span>
+</a>
+<a class="card" href="pather-panchali-akrur-sambad.html">
+<h2>অক্রূর সংবাদ</h2>
+<p>কাশীর জীবন, অপুর পড়াশোনা, স্মৃতি এবং ভবিষ্যতের পথে এগিয়ে চলা।</p>
+<span class="badge">তৃতীয় খণ্ড</span>
+</a>
+<a class="card" href="pather-panchali-question-answer.html">
+<h2>প্রশ্নোত্তর</h2>
+<p>তিন খণ্ড মিলিয়ে সংক্ষিপ্ত ও রচনাধর্মী প্রশ্নের উত্তর। উত্তর খুলে পড়া বা একসঙ্গে দেখার সুবিধা আছে।</p>
+<span class="badge">১৩০টি প্রশ্ন</span>
+</a>
+</div>
+</main>
+<footer>সহজ ভাষায় তৈরি শিক্ষার্থী সহায়িকা। প্রতিটি পাঠে সূচিপত্র, শব্দার্থ ও মুদ্রণ-সহায়তা রয়েছে।</footer>
+<script>
+const root=document.documentElement;
+const themeButton=document.getElementById('theme');
+if(localStorage.getItem('pp-theme')==='dark')root.dataset.theme='dark';
+themeButton.addEventListener('click',()=>{
+ const dark=root.dataset.theme==='dark';
+ root.dataset.theme=dark?'light':'dark';
+ localStorage.setItem('pp-theme',dark?'light':'dark');
+});
+</script>
+</body>
+</html>
